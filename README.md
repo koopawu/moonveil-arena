@@ -8,6 +8,8 @@
 
 ## 开始游戏
 
+[在线试玩 Moonveil Arena](https://koopawu.github.io/moonveil-arena/index.html)
+
 下载 [index.html](./index.html) 的原始文件，在现代浏览器中打开，点击「开启试炼」。图片和游戏逻辑都已内嵌，离线即可游玩。触屏设备建议横屏。
 
 | 操作 | 键盘 | 触屏 |
